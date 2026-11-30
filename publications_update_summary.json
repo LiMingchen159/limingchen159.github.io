@@ -1,8 +1,7 @@
 {
     "has_new_papers": true,
     "new_paper_titles": [
-        "A 2.5-year campus-level smart meter database with equipment data for energy analytics",
-        "A transferable retrieval-and-reranking framework for mapping BMS points to building semantic metadata"
+        "2.5-year campus-level smart meter database with equipment data for energy analytics"
     ],
-    "has_citation_updates": true
+    "has_citation_updates": false
 }

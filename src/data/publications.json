@@ -329,19 +329,19 @@
         "date": "2024-11-15"
     },
     {
-        "id": "a-2-5-year-campus-level-2024",
-        "title": "A 2.5-year campus-level smart meter database with equipment data for energy analytics",
+        "id": "2-5-year-campus-level-smart-2024",
+        "title": "2.5-year campus-level smart meter database with equipment data for energy analytics",
         "authors": [
-            "Mingchen Li",
-            "Zhe Wang",
-            "Yao Qu",
-            "Kin Ming Chui",
-            "Marcus Leung-Shea"
+            "M Li",
+            "Z Wang",
+            "Y Qu",
+            "KM Chui",
+            "MA Leung-Shea"
         ],
-        "venue": "Dryad Data Set, 3908, 2024",
+        "venue": "Dryad10 5061, 2024",
         "year": 2024,
-        "date": "2024-08-01",
-        "abstract": "In response to the increasing necessity for accurate campus electricity management, understanding load patterns is essential for enhancing energy efficiency and optimizing usage. Yet, comprehensive electricity load data for campus buildings and their internal systems is often insufficient, posing challenges for research. This paper presents an energy consumption monitoring dataset from the Hong Kong University of Science and Technology (HKUST) campus, featuring data from over 1,400 meters across more than 20 buildings, collected over two and a half years. Utilizing the Brick Schema curation strategy, raw data was refined into a research-ready format. This dataset facilitates a variety of research applications, including load pattern recognition, fault detection, demand response strategies, and load forecasting.",
+        "date": "",
+        "abstract": "",
         "tags": [],
         "citations": 1,
         "featured": true,
