@@ -92,7 +92,27 @@
         "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xpVXHpcAAAAJ&pagesize=100&citation_for_view=xpVXHpcAAAAJ:roLk4NBRz8UC"
     },
     {
-        "id": "applying-semantic-model-for-easy-and-2025",
+        "id": "buildinggpt-query-building-semantic-data-using-2026",
+        "title": "BuildingGPT: Query building semantic data using large language models and vector-graph retrieval-augmented generation",
+        "authors": [
+            "Mingchen Li",
+            "Zhe Wang"
+        ],
+        "venue": "Building and Environment 287, 113855, 2026",
+        "year": 2026,
+        "date": "",
+        "abstract": "Semantic web technologies offer a promising avenue for integrating heterogeneous building data across the entire Architecture, Engineering, Construction, and Operation (AECO) lifecycle. Yet querying such ontology-based data remains challenging, as it typically demands expertise in formal query languages like SPARQL Protocol and RDF Query Language (SPARQL). To address this, we present BuildingGPT, a novel framework that harnesses Large Language Models (LLMs) and a vector-graph retrieval-augmented generation (VG-RAG) pipeline. This approach empowers users to intuitively query building data grounded in semantic ontologies (e.g., the Brick Schema) using natural language. Evaluations on synthetic question types derived from 45 Brick Schema-based real building models—covering four complexities and six question types (18,555 samples)—demonstrate that VG-RAG outperforms baselines by …",
+        "tags": [],
+        "citations": 51,
+        "featured": true,
+        "author_status": "first",
+        "links": {
+            "pdf": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xpVXHpcAAAAJ&pagesize=100&citation_for_view=xpVXHpcAAAAJ:eQOLeE2rZwMC"
+        },
+        "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xpVXHpcAAAAJ&pagesize=100&citation_for_view=xpVXHpcAAAAJ:eQOLeE2rZwMC"
+    },
+    {
+        "id": "applying-semantic-model-for-easy-and-2026",
         "title": "Applying semantic model for easy and fast deployment of chiller sequencing algorithm",
         "authors": [
             "Shuhao Li",
@@ -100,9 +120,9 @@
             "Ziqi Hu",
             "Zhe Wang"
         ],
-        "venue": "Energy and Buildings, 116830, 2025",
-        "year": 2025,
-        "date": "2025-12-07",
+        "venue": "Energy and Buildings 352, 116830, 2026",
+        "year": 2026,
+        "date": "",
         "abstract": "Though model predictive control (MPC) has demonstrated promising energy saving and load shifting potentials, however its widespread adoption in real buildings is limited, majorly because of the high engineering costs and lack of reusability of the current site-specific deployments. The high cost stems from cross-building data and system heterogeneity and the tight coupling of building-specific information with the MPC controller. This paper presents a semantic model based framework that is designed to address this deployment bottleneck. The framework achieves a smooth decoupling of control logic from building description, which is represented by Brick Schema to formally encode hardware topology, data points, and operational constraints as queryable metadata. This allows a generic controller to discover its entire operational context at runtime. The approach is made more accessible through a structured …",
         "tags": [],
         "citations": 0,
@@ -134,25 +154,6 @@
         "date": "2025-10-31"
     },
     {
-        "id": "buildinggpt-query-building-semantic-data-using-2025",
-        "title": "BuildingGPT: Query Building Semantic Data Using Large Language Models and Vector-Graph Retrieval-Augmented Generation",
-        "authors": [
-            "Mingchen Li",
-            "Zhe Wang"
-        ],
-        "venue": "Building and Environment",
-        "year": 2025,
-        "abstract": "Semantic web technologies offer a promising avenue for integrating heterogeneous building data across the entire Architecture, Engineering, Construction, and Operation (AECO) lifecycle. Yet querying such ontology-based data remains challenging, as it typically demands expertise in formal query languages like SPARQL Protocol and RDF Query Language (SPARQL). To address this, we present BuildingGPT, a novel framework that harnesses Large Language Models (LLMs) and a vector-graph retrieval-augmented generation (VG-RAG) pipeline. This approach empowers users to intuitively query building data grounded in semantic ontologies (e.g., the Brick Schema) using natural language. Evaluations on synthetic question types derived from 45 Brick Schema-based real building models—covering four complexities and six question types (18,555 samples)—demonstrate that VG-RAG outperforms baselines by …",
-        "tags": [],
-        "citations": 50,
-        "featured": true,
-        "author_status": "first",
-        "links": {
-            "pdf": "https://www.sciencedirect.com/science/article/pii/S0360132325013253"
-        },
-        "date": "2025-10-11"
-    },
-    {
         "id": "automating-exterior-bim-for-existing-buildings-2025",
         "title": "Automating exterior BIM for existing buildings using GIS data and UAV-based 3D modeling",
         "authors": [
@@ -167,7 +168,7 @@
         "year": 2025,
         "abstract": "Building Information Modelling (BIM) has wide applications in smart cities, yet many existing buildings lack BIM models due to the time, expertise, and effort required for manual creation. This paper proposed an automated workflow for generating exterior BIM models. The process begins with extracting building contours from Geographic Information Systems (GIS) data for Unmanned Aerial Vehicle (UAV) trajectory planning. UAVs then capture full-scale façade images, which are processed using monocular photogrammetry. Subsequently, MVSBuilding, a transfer-based Multi-view Stereo algorithm, is developed to generate a point cloud, segment it, and extract key structural components. Last, Dynamo is used to reconstruct an exterior BIM model based on the point cloud and component geometry. The resulting BIM is detailed enough to support building energy modeling (BEM) and daylight simulation. This approach …",
         "tags": [],
-        "citations": 10,
+        "citations": 11,
         "featured": false,
         "author_status": "co-first",
         "links": {
